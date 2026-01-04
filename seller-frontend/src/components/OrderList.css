@@ -1,0 +1,93 @@
+.order-list-page {
+  max-width: 1400px;
+}
+
+.order-list-page h2 {
+  font-size: 2rem;
+  color: #2d3748;
+  margin-bottom: 2rem;
+}
+
+.orders-table {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+  overflow: hidden;
+}
+
+.order-id {
+  font-weight: 700;
+  color: #667eea;
+}
+
+.amount {
+  font-weight: 700;
+  color: #48bb78;
+  font-size: 1.1rem;
+}
+
+.status-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.pending {
+  background: #fef5e7;
+  color: #d68910;
+}
+
+.status-badge.processing {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status-badge.shipped {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.status-badge.delivered {
+  background: #c8e6c9;
+  color: #2e7d32;
+}
+
+.status-badge.cancelled {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.btn-view {
+  padding: 0.5rem 1rem;
+  background: #4299e1;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+.btn-view:hover {
+  background: #3182ce;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 3rem;
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .orders-table {
+    overflow-x: auto;
+  }
+  
+  table {
+    min-width: 900px;
+  }
+}

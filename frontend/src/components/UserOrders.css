@@ -1,0 +1,64 @@
+.user-orders {
+  margin: 2rem auto;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  padding: 2rem;
+}
+.user-orders h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1.2rem;
+  color: #2d3748;
+}
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.1rem;
+}
+.orders-table th, .orders-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+.orders-table th {
+  background: #f7fafc;
+  color: #4a5568;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+}
+.orders-table tr {
+  border-bottom: 1px solid #e2e8f0;
+}
+.orders-table tr:last-child {
+  border-bottom: none;
+}
+.order-status-badge {
+  display: inline-block;
+  padding: 0.35em 1em;
+  border-radius: 20px;
+  font-size: 0.95em;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #fff;
+}
+.status-pending {
+  background: linear-gradient(90deg, #f6d365 0%, #fda085 100%);
+}
+.status-processing {
+  background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+}
+.status-shipped {
+  background: linear-gradient(90deg, #36d1c4 0%, #5b86e5 100%);
+}
+.status-delivered {
+  background: linear-gradient(90deg, #56ab2f 0%, #a8e063 100%);
+}
+.status-cancelled {
+  background: linear-gradient(90deg, #ff5858 0%, #f09819 100%);
+}
+.status-other {
+  background: #718096;
+}
+.orders-table td {
+  vertical-align: middle;
+}
